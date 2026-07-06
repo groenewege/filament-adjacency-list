@@ -2,6 +2,7 @@
 
 namespace Saade\FilamentAdjacencyList\Widgets;
 
+use Filament\Forms\ComponentContainer;
 use Filament\Forms\Concerns\InteractsWithForms;
 use Filament\Forms\Contracts\HasForms;
 use Filament\Forms\Form;
@@ -10,7 +11,7 @@ use Illuminate\Database\Eloquent\Model;
 use Saade\FilamentAdjacencyList\Forms\Components\AdjacencyList;
 
 /**
- * @property \Filament\Forms\ComponentContainer $form
+ * @property ComponentContainer $form
  */
 class AdjacencyListWidget extends Widgets\Widget implements HasForms
 {
