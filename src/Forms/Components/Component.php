@@ -72,6 +72,7 @@ abstract class Component extends Forms\Components\Field
                     }
 
                     $component->state($state);
+                    $component->callAfterStateUpdated();
                 },
             ],
         ]);
